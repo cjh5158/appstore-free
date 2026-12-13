@@ -49,7 +49,7 @@ async function fetchOne(region, platform) {
   const url = `${ITUNES_RSS}/${region.lower}/rss/${platform.rss}/limit=${LIMIT_PER_REGION}/json`;
   console.log(`[crawl] ${region.code}/${platform.code} fetching ${LIMIT_PER_REGION}...`);
   const res = await fetch(url, {
-    headers: { 'User-Agent': 'appstore-free/0.1 (+https://freeapp.laowe.club)' },
+    headers: { 'User-Agent': 'appstore-free-test/0.1 (+https://github.com/cjh5158/appstore-free)' },
   });
   if (!res.ok) {
     throw new Error(`iTunes RSS ${region.code}/${platform.code} HTTP ${res.status}`);
@@ -130,7 +130,7 @@ async function fetchMacSeed(bundleIds, region) {
   const url = `https://itunes.apple.com/lookup?bundleId=${encodeURIComponent(bundleIds)}&country=${region.lower}&entity=macSoftware`;
   console.log(`[crawl] ${region.code}/mac/seed looking up ${bundleIds.split(',').length} bundle IDs...`);
   const res = await fetch(url, {
-    headers: { 'User-Agent': 'appstore-free/0.1 (+https://freeapp.laowe.club)' },
+    headers: { 'User-Agent': 'appstore-free-test/0.1 (+https://github.com/cjh5158/appstore-free)' },
   });
   if (!res.ok) {
     throw new Error(`iTunes Lookup ${region.code}/mac HTTP ${res.status}`);
@@ -188,7 +188,7 @@ async function main() {
     try {
       const url = `${ITUNES_RSS}/${region.lower}/rss/topfreeapplications/limit=100/json`;
       console.log(`[crawl] ${region.code}/topfree fetching 100...`);
-      const res = await fetch(url, { headers: { 'User-Agent': 'appstore-free/0.1 (+https://freeapp.laowe.club)' } });
+      const res = await fetch(url, { headers: { 'User-Agent': 'appstore-free-test/0.1 (+https://github.com/cjh5158/appstore-free)' } });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       const entries = json.feed?.entry || [];
@@ -236,7 +236,7 @@ async function main() {
     try {
       const url = `${ITUNES_RSS}/${region.lower}/rss/newfreeapplications/limit=100/json`;
       console.log(`[crawl] ${region.code}/newfree fetching 100...`);
-      const res = await fetch(url, { headers: { 'User-Agent': 'appstore-free/0.1 (+https://freeapp.laowe.club)' } });
+      const res = await fetch(url, { headers: { 'User-Agent': 'appstore-free-test/0.1 (+https://github.com/cjh5158/appstore-free)' } });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       const entries = json.feed?.entry || [];
