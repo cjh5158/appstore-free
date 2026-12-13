@@ -1,6 +1,6 @@
 {
-  "date": "2026-09-01",
-  "generated_at": "2026-09-01T05:10:32.301Z",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:06:55.912Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -13,18 +13,7 @@
       "artist_name": "Anki Software, LLC",
       "genre": "教育",
       "track_view_url": "https://apps.apple.com/jp/app/ankimobile-flashcards/id373493387?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/6b/da/306bdac5-3088-c97f-c682-e4626bfc6b43/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6760401505",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 3900,
-      "track_name": "ファンタジーライフｉ",
-      "artist_name": "Level-5 Inc.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95%EF%BD%89/id6760401505?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/53/6f/f8536f29-5460-8696-25f5-a758f56e54e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/7e/30/c87e3072-cc08-8200-b367-ddd8230ad3bf/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "1496918059",
@@ -35,7 +24,18 @@
       "artist_name": "SQUARE ENIX",
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA2-%E3%82%A4%E3%83%AB%E3%81%A8%E3%83%AB%E3%82%AB%E3%81%AE%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E9%8D%B5sp/id1496918059?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/0c/f6/750cf65e-6f32-ccaa-66cc-abb8648e59b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a6/78/77a6788b-673b-3029-53a0-54fde220edb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1642707350",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3800,
+      "track_name": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
+      "artist_name": "SQUARE ENIX",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "730263398",
@@ -49,15 +49,15 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/3e/84/dc3e846a-19f2-e301-53d9-2b8ce9b72a74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "1642707350",
+      "app_id": "6757778100",
       "region": "JP",
       "currency": "JPY",
-      "price": 3800,
-      "track_name": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
+      "price": 3500,
+      "track_name": "トルネコの大冒険 不思議のダンジョン",
       "artist_name": "SQUARE ENIX",
       "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/98/cb/8798cba8-fc96-84f8-dd51-a83a5bba4b4e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%88%E3%83%AB%E3%83%8D%E3%82%B3%E3%81%AE%E5%A4%A7%E5%86%92%E9%99%BA-%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3/id6757778100?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/96/20/e6962009-0104-6f22-750a-ca39a181ee8c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6754688764",
@@ -71,17 +71,6 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/7f/22/777f228c-a124-bfa0-06ca-cf3ec195a610/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6755099956",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 3480,
-      "track_name": "スマスロ ゴッドイーターリザレクション",
-      "artist_name": "Sammy Networks Co., Ltd.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
-    },
-    {
       "app_id": "1372670435",
       "region": "JP",
       "currency": "JPY",
@@ -90,29 +79,29 @@
       "artist_name": "SQUARE ENIX",
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA-%E3%83%86%E3%83%AA%E3%83%BC%E3%81%AE%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89sp/id1372670435?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/e0/1e/29e01e45-679f-bcc9-aef0-7930643ee575/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/41/6b/25416b20-01a5-33a4-e924-6c5deab8e0c1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "1117998129",
       "region": "JP",
       "currency": "JPY",
       "price": 3000,
-      "track_name": "ヒューマン・アナトミー・アトラス2026",
+      "track_name": "ヒューマン・アナトミー・アトラス2027",
       "artist_name": "Visible Body Apps",
       "genre": "メディカル",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3-%E3%82%A2%E3%83%8A%E3%83%88%E3%83%9F%E3%83%BC-%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B92026/id1117998129?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/b7/1f/3db71ff7-569b-b1a3-9f14-88d7bbb57a1a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3-%E3%82%A2%E3%83%8A%E3%83%88%E3%83%9F%E3%83%BC-%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B92027/id1117998129?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b2/8b/10b28bc7-8d86-7c5a-177d-1d17a6bbf710/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6761354266",
+      "app_id": "6802539506",
       "region": "JP",
       "currency": "JPY",
       "price": 2980,
-      "track_name": "スマスロ 攻殻機動隊",
+      "track_name": "スマスロ 甲鉄城のカバネリ 海門（うなと）決戦",
       "artist_name": "Sammy Networks Co., Ltd.",
       "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A/id6761354266?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a1/67/4da1673a-808e-5810-79da-67ae731186c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E7%94%B2%E9%89%84%E5%9F%8E%E3%81%AE%E3%82%AB%E3%83%90%E3%83%8D%E3%83%AA-%E6%B5%B7%E9%96%80-%E3%81%86%E3%81%AA%E3%81%A8-%E6%B1%BA%E6%88%A6/id6802539506?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/63/02/d06302c7-c774-a9b8-a295-a5ad5ac2b80e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6747067433",
@@ -126,15 +115,26 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e8/80/b0e88002-3a40-bf50-61d9-5cb1ffd46f99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6759147233",
+      "app_id": "6761354266",
       "region": "JP",
       "currency": "JPY",
       "price": 2980,
-      "track_name": "スマスロ 北斗の拳 転生の章2",
+      "track_name": "スマスロ 攻殻機動隊",
       "artist_name": "Sammy Networks Co., Ltd.",
       "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3-%E8%BB%A2%E7%94%9F%E3%81%AE%E7%AB%A02/id6759147233?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/2c/fb/132cfba5-efbf-4ead-65f6-0dc01cc3c879/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A/id6761354266?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a1/67/4da1673a-808e-5810-79da-67ae731186c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6793855532",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2900,
+      "track_name": "魔法使いの夜",
+      "artist_name": "Aniplex Inc.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%A4%9C/id6793855532?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5f/60/725f6014-ffe7-8943-1c62-8d978fb270f0/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png"
     }
   ]
 }
