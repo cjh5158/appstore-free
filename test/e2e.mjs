@@ -5,12 +5,11 @@
  * 合成数据只写到 fixture 里。public/data/ 永不被污染，源数据在 CI / 本地都安全。
  *
  * 跑法：
- *   1. 安装：npm i -g playwright && npx playwright install chromium
- *   2. 编辑下方 PLAYWRIGHT_PATH 指向你的全局 playwright（其他机器改成各自的路径）
- *   3. npm test
+ *   1. 安装：npm i -D playwright && npx playwright install chromium
+ *   2. npm test
  */
 
-import { chromium } from '/Users/linweiheng/.npm-global/lib/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import { cp, mkdtemp, writeFile, rm, readdir, readFile, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
