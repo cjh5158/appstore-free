@@ -25,7 +25,7 @@ jobs:
           node-version: '22'  # wrangler 4.x 要求 Node ≥ 22
 
       - name: Install dependencies
-        run: npm install --no-save wrangler@latest
+        run: npm install --no-save wrangler@4.173.1
 
       - name: Apply D1 schema (idempotent)
         run: |
@@ -57,7 +57,7 @@ jobs:
             git push
           fi
 
-      - name: Deploy Worker (freeapp.laowe.club)
+      - name: Deploy Worker
         run: npx wrangler deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
