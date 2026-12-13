@@ -1,10 +1,7 @@
 -- OPC 14 · D1 schema · 2026-08-28（v2：加 platform 列，2026-08-30）
 -- 数据库名：appstore-free
--- 升级路径：DROP → CREATE。SQLite 不能 ALTER PRIMARY KEY，旧 baseline（0 真限免）可直接重建。
-
-DROP VIEW IF EXISTS today_free;
-DROP VIEW IF EXISTS week_free;
-DROP TABLE IF EXISTS prices;
+-- 注意（测试部署修改）：已删除 DROP VIEW/TABLE 行。daily workflow 每天都会执行本文件，
+-- DROP 会清空价格历史导致真限免检测恒为 0；CREATE TABLE/VIEW 均已用 IF NOT EXISTS，重复执行是幂等的。
 
 CREATE TABLE IF NOT EXISTS prices (
   app_id         TEXT NOT NULL,

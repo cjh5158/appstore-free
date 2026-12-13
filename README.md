@@ -1,4 +1,4 @@
-# AppStore 限免监测 (freeapp.laowe.club)
+# AppStore 限免监测 (appstore-free-test)
 
 > App Store iOS 限免应用监测站 · 多源 + 价格历史路线
 
@@ -11,8 +11,8 @@
 
 ## 上线域
 
-- 主：`https://freeapp.laowe.club/`
-- CF 子：`https://appstore-free.linweiheng2009.workers.dev/`
+- 主：`https://appstore-free-test/`（占位，正式域名待定）
+- CF 子：`<部署后自动生成的 workers.dev 子域>`
 
 ## 数据源
 
@@ -39,7 +39,7 @@
 
 ```bash
 # 拉取
-git clone https://github.com/linweiheng2009-ops/appstore-free.git
+git clone https://github.com/cjh5158/appstore-free.git
 cd appstore-free
 
 # 抓取（本地）
@@ -65,7 +65,7 @@ npm i -g playwright
 npx playwright install chromium
 ```
 
-如果全局 playwright 不在 `/Users/linweiheng/.npm-global/lib/node_modules/playwright/index.mjs`，改 `test/e2e.mjs` 顶部的 `import` 路径。
+E2E 已改用标准包导入：先 `npm i -D playwright && npx playwright install chromium`，再 `npm test`。
 
 ## D1 schema
 
@@ -102,13 +102,10 @@ WHERE t.price = 0
 
 1. **每日自动**：GitHub Actions（UTC 00:00 / SGT 08:00）→ 抓取 → 检测 → commit `data/` + `public/data/` → `wrangler deploy`（需要 repo secrets：CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID / D1_DATABASE_ID）
 2. **手动**：本地 `wrangler deploy`（OAuth 登录）
-3. `freeapp.laowe.club` 跟 CF 子域指向同一 Worker；主域需先在 Cloudflare DNS 加 CNAME（见 `docs/SETUP.md`）
+3. `appstore-free-test`（占位）跟 CF 子域指向同一 Worker；主域需先在 Cloudflare DNS 加 CNAME（见 `docs/SETUP.md`）
 
 ## 前端数据契约
 
 `public/data/today_free.json`（今日）+ `public/data/week_free.json`（近 7 日，含 `free_date`；「昨日」Tab 从 7 日数据里筛）。
 检测脚本两份都写：`data/` 进 git 存档，`public/data/` 随 Worker 对外提供。
 
-## OPC 文档
-
-`~/Documents/OPC/14_AppStore限免监测/`（PROJECT_PLAN / README / TODO / docs/DECISIONS）
