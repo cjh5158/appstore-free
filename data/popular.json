@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T01:03:59.358Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T01:05:46.569Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -60,6 +60,28 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/96/20/e6962009-0104-6f22-750a-ca39a181ee8c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
+      "app_id": "6754688764",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3500,
+      "track_name": "不思議のダンジョン 風来のシレン6plus",
+      "artist_name": "Spike-Chunsoft CO, LTD.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3-%E9%A2%A8%E6%9D%A5%E3%81%AE%E3%82%B7%E3%83%AC%E3%83%B36plus/id6754688764?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/7f/22/777f228c-a124-bfa0-06ca-cf3ec195a610/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6755099956",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3480,
+      "track_name": "スマスロ ゴッドイーターリザレクション",
+      "artist_name": "Sammy Networks Co., Ltd.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
+    },
+    {
       "app_id": "1372670435",
       "region": "JP",
       "currency": "JPY",
@@ -113,28 +135,6 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A/id6761354266?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a1/67/4da1673a-808e-5810-79da-67ae731186c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6793855532",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2900,
-      "track_name": "魔法使いの夜",
-      "artist_name": "Aniplex Inc.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%A4%9C/id6793855532?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5f/60/725f6014-ffe7-8943-1c62-8d978fb270f0/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6504323939",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2800,
-      "track_name": "ドラゴンクエストX　目覚めし五つの種族　オフライン",
-      "artist_name": "SQUARE ENIX",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88x-%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%97%E4%BA%94%E3%81%A4%E3%81%AE%E7%A8%AE%E6%97%8F-%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3/id6504323939?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/3e/bc/143ebcfe-fbef-6229-cafc-8358bc68eefd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     }
   ]
 }
