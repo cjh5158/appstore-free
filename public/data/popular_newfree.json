@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T00:30:01.381Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:29:21.085Z",
   "source": "iTunes RSS newfreeapplications × 6 国",
   "total": 30,
   "apps": [
@@ -143,16 +143,6 @@
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/the-14th-club/id6805187819?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/86/8a/c3868a9b-80fc-762a-e985-f2b6ba050b49/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6783414605",
-      "track_name": "WillowShelf Records",
-      "artist_name": "Mastertrans SIA",
-      "genre": "Lifestyle",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/willowshelf-records/id6783414605?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/4e/31/5d4e3182-6102-a556-1db1-8c17de9bfa3c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6793265481",
@@ -302,7 +292,17 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/order-again-restaurant-diary/id6845245779?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/17/7d/b8177d55-402a-dada-5fe0-8e69ae8510e5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/32/f4/2032f489-a081-82a8-1ef2-c3cd7654fbb9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6839115442",
+      "track_name": "Pelagraft – Creature Evolution",
+      "artist_name": "CST3 Media, LLC",
+      "genre": "Games",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/pelagraft-creature-evolution/id6839115442?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/84/bd/be84bd82-6e2b-2c71-bed2-b7adec67e830/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T00:30:09.207Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:29:27.640Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -49,17 +49,6 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e8/80/b0e88002-3a40-bf50-61d9-5cb1ffd46f99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6761354266",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2980,
-      "track_name": "スマスロ 攻殻機動隊",
-      "artist_name": "Sammy Networks Co., Ltd.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A/id6761354266?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a1/67/4da1673a-808e-5810-79da-67ae731186c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
-    },
-    {
       "app_id": "6793855532",
       "region": "JP",
       "currency": "JPY",
@@ -93,6 +82,17 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/20/8d/59208d93-c00c-a804-4cbf-5767e045da03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
+      "app_id": "6760401505",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2300,
+      "track_name": "ファンタジーライフｉ",
+      "artist_name": "Level-5 Inc.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95%EF%BD%89/id6760401505?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/84/13/5284132b-a8bd-9597-7e06-0f215b501534/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
       "app_id": "1496918059",
       "region": "JP",
       "currency": "JPY",
@@ -104,17 +104,6 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a6/78/77a6788b-673b-3029-53a0-54fde220edb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "1642707350",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2280,
-      "track_name": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
-      "artist_name": "SQUARE ENIX",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
       "app_id": "730263398",
       "region": "JP",
       "currency": "JPY",
@@ -124,6 +113,17 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88viii-%E7%A9%BA%E3%81%A8%E6%B5%B7%E3%81%A8%E5%A4%A7%E5%9C%B0%E3%81%A8%E5%91%AA%E3%82%8F%E3%82%8C%E3%81%97%E5%A7%AB%E5%90%9B/id730263398?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/3e/84/dc3e846a-19f2-e301-53d9-2b8ce9b72a74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1642707350",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2280,
+      "track_name": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
+      "artist_name": "SQUARE ENIX",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6760749740",
