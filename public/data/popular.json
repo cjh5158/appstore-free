@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T00:29:27.640Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T00:19:38.828Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -14,6 +14,17 @@
       "genre": "教育",
       "track_view_url": "https://apps.apple.com/jp/app/ankimobile-flashcards/id373493387?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/7e/30/c87e3072-cc08-8200-b367-ddd8230ad3bf/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6755099956",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3480,
+      "track_name": "スマスロ ゴッドイーターリザレクション",
+      "artist_name": "Sammy Networks Co., Ltd.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
     },
     {
       "app_id": "1117998129",
@@ -124,17 +135,6 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6760749740",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2200,
-      "track_name": "[パチスロ]真打 吉宗",
-      "artist_name": "PAON DP Inc.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E7%9C%9F%E6%89%93-%E5%90%89%E5%AE%97/id6760749740?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/f8/2d/b9f82d99-78de-fc67-2825-7bd635e2cf73/AppIcon_sim-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png"
     }
   ]
 }
