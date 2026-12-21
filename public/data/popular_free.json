@@ -1,9 +1,19 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T00:19:20.521Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T00:38:47.424Z",
   "source": "iTunes RSS topfreeapplications × 6 国",
   "total": 30,
   "apps": [
+    {
+      "app_id": "6760173601",
+      "track_name": "Muse from Meta",
+      "artist_name": "Meta Platforms, Inc.",
+      "genre": "Productivity",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png"
+    },
     {
       "app_id": "6753807741",
       "track_name": "frenzy - friends only",
@@ -13,16 +23,6 @@
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/3f/fb/263ffb29-f10a-339b-e675-9e47eb48122c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6760173601",
-      "track_name": "Muse from Meta",
-      "artist_name": "Meta Platforms, Inc.",
-      "genre": "Productivity",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6741796873",
@@ -52,67 +52,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/09/80/710980fc-296d-0c8f-5f98-46ccd34c2f65/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "1223471316",
-      "track_name": "Shop: Track, Pay, Discover",
-      "artist_name": "Shopify Inc.",
-      "genre": "Shopping",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/9a/95/469a9502-aafe-56b9-0ef5-b16cb44c1aad/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6473753684",
-      "track_name": "Claude by Anthropic",
-      "artist_name": "Anthropic PBC",
-      "genre": "Productivity",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "632064380",
-      "track_name": "Vinted: Pre-loved marketplace",
-      "artist_name": "Vinted Limited",
-      "genre": "Shopping",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "1500855883",
-      "track_name": "CapCut: Video & Photo Editor",
-      "artist_name": "Bytedance Pte. Ltd",
-      "genre": "Photo & Video",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "1089294040",
-      "track_name": "Capital One Shopping: Save Now",
-      "artist_name": "Wikibuy, LLC",
-      "genre": "Shopping",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6767364919",
-      "track_name": "Trump Accounts: Official App",
-      "artist_name": "U.S. Department of the Treasury",
-      "genre": "Finance",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/32/35/f8323549-b5a5-eaf7-e04b-3177e485a992/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6447582581",
@@ -125,44 +65,44 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6477489729",
-      "track_name": "Google Gemini",
-      "artist_name": "Google",
-      "genre": "Productivity",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "284815942",
-      "track_name": "Google",
-      "artist_name": "Google",
-      "genre": "Utilities",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/google/id284815942?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "338137227",
-      "track_name": "Walmart: Shopping & Savings",
-      "artist_name": "Walmart",
+      "app_id": "632064380",
+      "track_name": "Vinted: Pre-loved marketplace",
+      "artist_name": "Vinted Limited",
       "genre": "Shopping",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "585027354",
-      "track_name": "Google Maps",
-      "artist_name": "Google",
-      "genre": "Navigation",
+      "app_id": "6473753684",
+      "track_name": "Claude by Anthropic",
+      "artist_name": "Anthropic PBC",
+      "genre": "Productivity",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/google-maps/id585027354?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/5d/b8/ad5db814-52e0-ccd6-d3f4-d145aedbf0c4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1223471316",
+      "track_name": "Shop: Track, Pay, Discover",
+      "artist_name": "Shopify Inc.",
+      "genre": "Shopping",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/9a/95/469a9502-aafe-56b9-0ef5-b16cb44c1aad/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1500855883",
+      "track_name": "CapCut: Video & Photo Editor",
+      "artist_name": "Bytedance Pte. Ltd",
+      "genre": "Photo & Video",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "1636235979",
@@ -175,84 +115,14 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/b5/cfbab54b-4ee6-8393-0e0e-2af9d803c672/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6800382207",
-      "track_name": "DFAS myPay",
-      "artist_name": "Defense Finance & Accounting Service",
-      "genre": "Finance",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6768593043",
-      "track_name": "BlinkDrama - HD Short Dramas",
-      "artist_name": "Atlas Ventures Culture & Technology Limited",
-      "genre": "Entertainment",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "310633997",
-      "track_name": "WhatsApp",
-      "artist_name": "WhatsApp Inc.",
-      "genre": "Social Networking",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6446901002",
-      "track_name": "Threads",
-      "artist_name": "Instagram, Inc.",
-      "genre": "Social Networking",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/threads/id6446901002?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "384830320",
-      "track_name": "Life360: Family Safety & GPS",
-      "artist_name": "Life360",
-      "genre": "Social Networking",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/life360-family-safety-gps/id384830320?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/d0/a1/c5d0a181-ee38-63dd-afe4-ee2a349ac220/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6817187484",
-      "track_name": "Untraced: Find the Suspect",
-      "artist_name": "XUAN TUNG NGO",
-      "genre": "Entertainment",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/90/ff/d190ffd1-8c5d-115d-368b-78aff71666ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "422689480",
-      "track_name": "Gmail - Email by Google",
+      "app_id": "6477489729",
+      "track_name": "Google Gemini",
       "artist_name": "Google",
       "genre": "Productivity",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "1488269261",
-      "track_name": "Whatnot: Shop, Sell, Connect",
-      "artist_name": "Whatnot Inc.",
-      "genre": "Shopping",
-      "region": "US",
-      "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/aa/fa/daaafa19-591d-e943-1920-bfcab1232ced/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "835599320",
@@ -265,14 +135,144 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "719972451",
-      "track_name": "DoorDash: Food, Grocery, More",
-      "artist_name": "DoorDash, Inc.",
-      "genre": "Food & Drink",
+      "app_id": "284815942",
+      "track_name": "Google",
+      "artist_name": "Google",
+      "genre": "Utilities",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/1a/e4/ad1ae464-b522-cc08-6b52-eed301c8d23e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/google/id284815942?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6817187484",
+      "track_name": "Untraced: Find the Suspect",
+      "artist_name": "XUAN TUNG NGO",
+      "genre": "Entertainment",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/90/ff/d190ffd1-8c5d-115d-368b-78aff71666ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "310633997",
+      "track_name": "WhatsApp",
+      "artist_name": "WhatsApp Inc.",
+      "genre": "Social Networking",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "544007664",
+      "track_name": "YouTube",
+      "artist_name": "Google",
+      "genre": "Photo & Video",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/youtube/id544007664?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "338137227",
+      "track_name": "Walmart: Shopping & Savings",
+      "artist_name": "Walmart",
+      "genre": "Shopping",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "422689480",
+      "track_name": "Gmail - Email by Google",
+      "artist_name": "Google",
+      "genre": "Productivity",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "389801252",
+      "track_name": "Instagram",
+      "artist_name": "Instagram, Inc.",
+      "genre": "Photo & Video",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/instagram/id389801252?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/15/ca/1b15ca99-146f-2c38-6670-7c7d6ae91f5b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6767364919",
+      "track_name": "Trump Accounts: Official App",
+      "artist_name": "U.S. Department of the Treasury",
+      "genre": "Finance",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "585027354",
+      "track_name": "Google Maps",
+      "artist_name": "Google",
+      "genre": "Navigation",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/google-maps/id585027354?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6768593043",
+      "track_name": "BlinkDrama - HD Short Dramas",
+      "artist_name": "Atlas Ventures Culture & Technology Limited",
+      "genre": "Entertainment",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "284882215",
+      "track_name": "Facebook",
+      "artist_name": "Meta Platforms, Inc.",
+      "genre": "Social Networking",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/facebook/id284882215?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/3b/aa/e53baaed-2cb9-2fea-c17c-44ae9755e437/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1641486558",
+      "track_name": "Temu: Shop Like a Billionaire",
+      "artist_name": "Temu",
+      "genre": "Shopping",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/27/8f/d3278ff0-b27d-e0b0-1e35-e94ab48ac37f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "1089294040",
+      "track_name": "Capital One Shopping: Save Now",
+      "artist_name": "Wikibuy, LLC",
+      "genre": "Shopping",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6446901002",
+      "track_name": "Threads",
+      "artist_name": "Instagram, Inc.",
+      "genre": "Social Networking",
+      "region": "US",
+      "currency": "USD",
+      "track_view_url": "https://apps.apple.com/us/app/threads/id6446901002?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png"
     },
     {
       "app_id": "324684580",
@@ -285,24 +285,24 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "333903271",
-      "track_name": "X",
-      "artist_name": "X Corp.",
-      "genre": "News",
+      "app_id": "719972451",
+      "track_name": "DoorDash: Food, Grocery, More",
+      "artist_name": "DoorDash, Inc.",
+      "genre": "Food & Drink",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/x/id333903271?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/1a/e4/ad1ae464-b522-cc08-6b52-eed301c8d23e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "1641486558",
-      "track_name": "Temu: Shop Like a Billionaire",
-      "artist_name": "Temu",
-      "genre": "Shopping",
+      "app_id": "1632713844",
+      "track_name": "Kalshi: Trade Sports & Events",
+      "artist_name": "KalshiEX LLC",
+      "genre": "Finance",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/27/8f/d3278ff0-b27d-e0b0-1e35-e94ab48ac37f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/9a/b0/b89ab0e2-d8d7-b7ca-388d-0289f42626a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     }
   ]
 }
