@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T00:38:56.130Z",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:31:03.561Z",
   "source": "iTunes RSS newfreeapplications × 6 国",
   "total": 30,
   "apps": [
@@ -92,7 +92,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/merge-melody/id6832357804?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/f2/84/a3f2845b-824c-4afd-ab4b-52fa96202fed/App_Icon-marketing.lsr/283x170bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/ca/ca/bdcaca76-3670-eaae-aad8-44dde2c70439/App_Icon-marketing.lsr/283x170bb.png"
     },
     {
       "app_id": "6834572436",
@@ -136,13 +136,13 @@
     },
     {
       "app_id": "6805187819",
-      "track_name": "The 14th Club",
+      "track_name": "14th Club: Swing Your Phone",
       "artist_name": "Watch This Move LLC",
       "genre": "Games",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/the-14th-club/id6805187819?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/86/8a/c3868a9b-80fc-762a-e985-f2b6ba050b49/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/14th-club-swing-your-phone/id6805187819?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/7f/87/f17f87ff-d5a1-44a3-cb36-fbf5a412ad14/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6793265481",
@@ -182,7 +182,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/constellation-taipei/id6809656479?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/d0/27/08d02748-e526-be35-a81f-cdeb35fe368e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/48/c3/5a48c34c-e825-ba58-6d6b-064fc4f0e03f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6843654928",
@@ -272,7 +272,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/shift-snap-roster-scanner/id6846670974?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/1f/c7/5b1fc736-8bdc-65fc-a9c2-d50c8bfd338a/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b0/64/82b064ef-8563-8f22-5c88-5ff7ac5e306f/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png"
     },
     {
       "app_id": "6841663391",
@@ -302,7 +302,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/pelagraft-creature-evolution/id6839115442?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/84/bd/be84bd82-6e2b-2c71-bed2-b7adec67e830/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/86/4e/25864e26-2d2d-d306-8e90-4e64d394dc2d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     }
   ]
 }
