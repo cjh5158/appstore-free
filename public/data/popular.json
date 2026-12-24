@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T00:29:11.192Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:31:33.888Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -14,6 +14,17 @@
       "genre": "教育",
       "track_view_url": "https://apps.apple.com/jp/app/ankimobile-flashcards/id373493387?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/7e/30/c87e3072-cc08-8200-b367-ddd8230ad3bf/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6819922062",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3480,
+      "track_name": "eフィーバーブルーロック",
+      "artist_name": "Safari Games Co., Ltd.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/e%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF/id6819922062?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/b0/ba/33b0bac5-2145-6495-52aa-484b6075cd4e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6755099956",
@@ -36,6 +47,17 @@
       "genre": "メディカル",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3-%E3%82%A2%E3%83%8A%E3%83%88%E3%83%9F%E3%83%BC-%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B92027/id1117998129?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b2/8b/10b28bc7-8d86-7c5a-177d-1d17a6bbf710/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6831724610",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 3000,
+      "track_name": "KANI-Filter",
+      "artist_name": "ROKA DESIGN KIKAKU K.K.",
+      "genre": "写真／ビデオ",
+      "track_view_url": "https://apps.apple.com/jp/app/kani-filter/id6831724610?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/4c/bd/d94cbd04-3b49-210d-7291-fe380c5f8ecb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6802539506",
@@ -113,28 +135,6 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA2-%E3%82%A4%E3%83%AB%E3%81%A8%E3%83%AB%E3%82%AB%E3%81%AE%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E9%8D%B5sp/id1496918059?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a6/78/77a6788b-673b-3029-53a0-54fde220edb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "730263398",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2280,
-      "track_name": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
-      "artist_name": "SQUARE ENIX",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88viii-%E7%A9%BA%E3%81%A8%E6%B5%B7%E3%81%A8%E5%A4%A7%E5%9C%B0%E3%81%A8%E5%91%AA%E3%82%8F%E3%82%8C%E3%81%97%E5%A7%AB%E5%90%9B/id730263398?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/3e/84/dc3e846a-19f2-e301-53d9-2b8ce9b72a74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "1642707350",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 2280,
-      "track_name": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
-      "artist_name": "SQUARE ENIX",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     }
   ]
 }
