@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T00:31:34.801Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:56:37.997Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -36,17 +36,6 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
-    },
-    {
-      "app_id": "1117998129",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 3000,
-      "track_name": "ヒューマン・アナトミー・アトラス2027",
-      "artist_name": "Visible Body Apps",
-      "genre": "メディカル",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3-%E3%82%A2%E3%83%8A%E3%83%88%E3%83%9F%E3%83%BC-%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B92027/id1117998129?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b2/8b/10b28bc7-8d86-7c5a-177d-1d17a6bbf710/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6802539506",
@@ -135,6 +124,17 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA2-%E3%82%A4%E3%83%AB%E3%81%A8%E3%83%AB%E3%82%AB%E3%81%AE%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E9%8D%B5sp/id1496918059?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a6/78/77a6788b-673b-3029-53a0-54fde220edb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "730263398",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2280,
+      "track_name": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
+      "artist_name": "SQUARE ENIX",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88viii-%E7%A9%BA%E3%81%A8%E6%B5%B7%E3%81%A8%E5%A4%A7%E5%9C%B0%E3%81%A8%E5%91%AA%E3%82%8F%E3%82%8C%E3%81%97%E5%A7%AB%E5%90%9B/id730263398?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/3e/84/dc3e846a-19f2-e301-53d9-2b8ce9b72a74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     }
   ]
 }
