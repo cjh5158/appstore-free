@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T00:30:26.599Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:30:25.827Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -27,17 +27,6 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/d3/6c/33d36c50-e115-31e1-bb90-81cca93d7866/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "6755099956",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 3480,
-      "track_name": "スマスロ ゴッドイーターリザレクション",
-      "artist_name": "Sammy Networks Co., Ltd.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
-    },
-    {
       "app_id": "6802539506",
       "region": "JP",
       "currency": "JPY",
@@ -58,6 +47,17 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3-%E9%A2%A8%E6%9D%A5%E3%81%AE%E3%82%B7%E3%83%AC%E3%83%B36plus/id6754688764?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/7f/22/777f228c-a124-bfa0-06ca-cf3ec195a610/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6747067433",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2980,
+      "track_name": "e女神のカフェテラス",
+      "artist_name": "SUNSOFT",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/e%E5%A5%B3%E7%A5%9E%E3%81%AE%E3%82%AB%E3%83%95%E3%82%A7%E3%83%86%E3%83%A9%E3%82%B9/id6747067433?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e8/80/b0e88002-3a40-bf50-61d9-5cb1ffd46f99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6793855532",
@@ -82,15 +82,15 @@
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/96/20/e6962009-0104-6f22-750a-ca39a181ee8c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
-      "app_id": "364876095",
+      "app_id": "6742085982",
       "region": "JP",
       "currency": "JPY",
-      "price": 2500,
-      "track_name": "Jump Desktop (RDP, VNC, Fluid)",
-      "artist_name": "Phase Five Systems",
-      "genre": "ビジネス",
-      "track_view_url": "https://apps.apple.com/jp/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/20/8d/59208d93-c00c-a804-4cbf-5767e045da03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "price": 2780,
+      "track_name": "グノーシア",
+      "artist_name": "ACTIVE GAMING MEDIA Inc.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%8E%E3%83%BC%E3%82%B7%E3%82%A2/id6742085982?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/78/4b/1e784b20-ac63-8f54-367a-a2c0e2f9e9c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6760401505",
