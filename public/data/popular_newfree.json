@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T00:30:16.492Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:32:17.986Z",
   "source": "iTunes RSS newfreeapplications × 6 国",
   "total": 30,
   "apps": [
@@ -172,7 +172,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/pandapass-psle-practice-papers/id6850555250?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/8f/5f/9a8f5f75-947c-b401-d99b-823652ce6130/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/df/59/dbdf595a-2e16-2fb0-9fab-25c1774642f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6843599751",
@@ -212,7 +212,7 @@
       "region": "US",
       "currency": "USD",
       "track_view_url": "https://apps.apple.com/us/app/acorn-guard-tower-defense/id6851603806?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/bf/ee/b8bfee25-51a1-47b4-f739-d2b0d70fc168/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/b3/d2/a3b3d2fc-1f3d-d92c-8a84-2c87698388bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6851137773",
@@ -236,13 +236,13 @@
     },
     {
       "app_id": "6850327120",
-      "track_name": "Basic Nonogram",
+      "track_name": "Basic Nonogram: Logic Puzzles",
       "artist_name": "halilibrahim baki",
       "genre": "Games",
       "region": "US",
       "currency": "USD",
-      "track_view_url": "https://apps.apple.com/us/app/basic-nonogram/id6850327120?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/53/1d/d4531d87-23cc-4fc7-efc7-8eb4dccc1ba1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+      "track_view_url": "https://apps.apple.com/us/app/basic-nonogram-logic-puzzles/id6850327120?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/f5/78/9cf578df-fde4-512c-8c30-ca030df39c99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
     },
     {
       "app_id": "6851175525",
