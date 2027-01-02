@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T00:32:24.513Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:29:37.792Z",
   "source": "iOS 付费 app 价格倒序 · 去重 top 12",
   "total": 12,
   "apps": [
@@ -25,17 +25,6 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/e%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF/id6819922062?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/d3/6c/33d36c50-e115-31e1-bb90-81cca93d7866/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png"
-    },
-    {
-      "app_id": "6755099956",
-      "region": "JP",
-      "currency": "JPY",
-      "price": 3480,
-      "track_name": "スマスロ ゴッドイーターリザレクション",
-      "artist_name": "Sammy Networks Co., Ltd.",
-      "genre": "ゲーム",
-      "track_view_url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%82%B4%E3%83%83%E3%83%89%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%82%B6%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6755099956?uo=2",
-      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/22/a4/d322a490-96e6-c9ce-764f-f9764446d282/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png"
     },
     {
       "app_id": "6802539506",
@@ -135,6 +124,17 @@
       "genre": "ゲーム",
       "track_view_url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%EF%BC%93-%E9%AD%94%E6%97%8F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%A8%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E6%97%85/id1642707350?uo=2",
       "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/34/3b/a1343b65-d7b4-c304-71e9-fc1fc66e2bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+    },
+    {
+      "app_id": "6825139556",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 2200,
+      "track_name": "[パチスロ]押忍！番長番付",
+      "artist_name": "PAON DP Inc.",
+      "genre": "ゲーム",
+      "track_view_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E6%8A%BC%E5%BF%8D-%E7%95%AA%E9%95%B7%E7%95%AA%E4%BB%98/id6825139556?uo=2",
+      "artwork_url_100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/53/a9/a053a950-a9b0-12ff-8170-550005c19315/AppIcon_sim-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png"
     }
   ]
 }
